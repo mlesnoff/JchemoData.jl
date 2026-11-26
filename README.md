@@ -35,7 +35,8 @@ pnames(dat) # print the names of the objects contained in dat
 ## <span style="color:green"> **JLD2 datasets** </span> 
 
 ### **apples_brix**
-Sugar concentration (degrees Brix) in apples to be predicted from VIS-NIR spectra (reflectance; 300 – 1150 nm).
+Sugar concentration (degrees Brix; N=642) in apples to be predicted from VIS-NIR spectra 
+(reflectance, 300–1150 nm).
 
 Thanks to J.M. Roger and INRAE (Umr Itap) for having made available this dataset. 
 
